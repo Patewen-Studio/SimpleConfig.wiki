@@ -1,0 +1,1 @@
+All rights reserved. Patewen Studio (c) 2022 - 2024
